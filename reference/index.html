@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pigment · Summer coast</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<header>
+  <div class="brand"><i></i><i></i><i></i></div><b>Pigment</b>
+  <span class="rule"></span><span data-mark="folder"></span><span>Studio</span>
+  <span class="slash">/</span><strong>Summer coast</strong>
+  <nav>
+    <button id="undo" data-mark="undo" title="Undo palette · Ctrl Z"></button>
+    <button id="redo" data-mark="redo" title="Redo palette · Ctrl Y"></button>
+    <span class="rule"></span>
+    <button id="layout" data-mark="layout" title="Restore layout · R"></button>
+    <button id="export" data-mark="down">Export palette</button>
+  </nav>
+</header>
+<aside>
+  <button data-mark="pick" id="pick" title="Eyedropper · I" class="on"></button>
+  <button data-mark="hand" id="hand" title="Hand · H"></button>
+  <button data-mark="zoom" id="zoom" title="Zoom · Z"></button>
+  <hr><button data-mark="grid" id="grid" title="Composition grid · G"></button>
+  <button data-mark="help" id="help" title="Shortcuts · ?"></button>
+</aside>
+<main>
+  <section id="doc" aria-label="Image window">
+    <div class="title"><span data-mark="photo"></span>Cala Rossa.png<small>840 × 540 px</small><button data-mark="reset" id="reset" title="Reset view · 0"></button></div>
+    <div id="rx"></div><div id="ry"></div>
+    <div id="frame"><img id="art" src="cala.png" alt="Cala Rossa, an illustrated coastal village at sunset" draggable="false">
+      <div id="thirds" hidden></div>
+      <svg id="target" width="44" height="44" viewBox="-22 -22 44 44" fill="none">
+        <circle r="14" stroke="#232527" stroke-width="3"/><circle r="14" stroke="white" stroke-width="2"/>
+        <path d="M5 0h15M-5 0h-15M0 5v15M0-5v-15" stroke="#232527" stroke-width="3"/>
+        <path d="M5 0h15M-5 0h-15M0 5v15M0-5v-15" stroke="white"/>
+      </svg>
+    </div>
+  </section>
+  <section id="picker" aria-label="Color picker">
+    <div class="title"><i class="handle"></i>Color picker<button class="collapse" data-mark="minus" title="Collapse color picker"></button></div>
+    <div id="sv" title="Saturation and brightness"><i></i></div>
+    <div id="hue" title="Hue"><i></i></div>
+    <div class="values"><div id="chip"></div><label>HEX<input id="hex" spellcheck="false" maxlength="10"><button id="copy" data-mark="copy" title="Copy HEX"></button></label></div>
+    <div class="rgb"><label>R<input id="r"></label><label>G<input id="g"></label><label>B<input id="b"></label></div>
+  </section>
+  <section id="palette" aria-label="Palette">
+    <div class="title"><i class="handle"></i>Palette<button class="collapse" data-mark="minus" title="Collapse palette"></button></div>
+    <div id="tiles"></div>
+    <button id="add" data-mark="plus">Add color</button>
+  </section>
+  <div id="bar"><button id="minus" data-mark="minus" title="Zoom out"></button><strong id="percent">100%</strong><button id="plus" data-mark="plus" title="Zoom in"></button><span class="rule"></span><button id="fit" data-mark="fit" title="Center at 100% · 0"></button></div>
+</main>
+<footer><i></i><span id="state">Eyedropper</span><span class="rule"></span><span id="locX"></span><span id="locY"></span><span>sRGB</span><span class="rule"></span><span>8 bit / RGB</span></footer>
+<output role="status"></output>
+<dialog><button id="close">Close</button><h2>Keyboard shortcuts</h2>
+<p>I　Eyedropper　 ·　 H　Pan　 ·　 G　Grid</p><p>Z　Zoom in　 ·　 Alt + click in Zoom　Zoom out</p>
+<p>+ / −　Zoom by 25%　 ·　 0　Center at 100%</p><p>R　Restore layout　 ·　 Esc　Cancel drag</p>
+<p>Ctrl Z / Ctrl Y　Undo / redo palette changes</p>
+<p>Drag a title to move a window. Add color puts the current color first and drops the last swatch.</p></dialog>
+<script src="symbols.js"></script><script src="plane.js"></script><script src="app.js"></script>
+</body>
+</html>

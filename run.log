@@ -1,0 +1,38 @@
+2026-12-29T17:34:16.395571+08:00 Windows 10.0.19045 Python 3.13.3 Pillow 12.3.0 Playwright 1.59.0
+checks/verify.py 96a886618755a8775dfe2ae3ae1e9342ef802c305fc9f142ada41835bbc62595
+node v22.23.1
+0041e84b61ca3a3d54a7495c9c8705da00cc229aa7c6ae2c33f490862be10ad0 reference/app.js
+969969179c60b1a38934b752b068d4d97a0fdcbb3be5af61afa9f1679cc15b3c reference/BUILD.md
+2ce2781b4c191ed3496d432821760ed9b9d227726174bdf2deb9b6b62debcf8a reference/cala.png
+88d65b7d0e85abc768b48c33508c51e6470f4c50f4160aae5febfcb0aa0190c2 reference/index.html
+60401bd629bafa663ce3862305508c361626c1f3f13faf77f3715f00f686fcaa reference/plane.js
+3d3003321cb5806e40f8aad65d9caa9f38783f76ef32def6bfb7575c3a615ad1 reference/serve.mjs
+0fa1f10dfba85207fb4fddaf54ad749deb4c7455622cdba5a2b00faa242a1d38 reference/symbols.js
+6f7cbff1149779cb5ca57074d1dde2ec93be5b4c94cb7af538934cfa4722bbfb reference/ui.css
+reference > node serve.mjs | bound to loopback
+Chromium 161.0.8219.4
+1280-1x panned centers 100/150/100 [[579.0, 447.0], [602.5, 457.5], [579.0, 447.0]]
+1280-1x offline 6 samples center [[532.0, 426.0], [532.0, 426.0], [532.0, 426.0]] MAE / >16% [0.92141, 1.47451]
+F1 PASS avoid both, front, desk snap, neighbor snap, cancel, restore, collapse
+F2 PASS pan, ruler, empty margin, tools, limits, grid, help
+F3 PASS HSV, RGB, HEX, invalid, history, duplicate, export, copy: Select and press Ctrl+C
+1280-2x panned centers 100/150/100 [[579.0, 447.0], [602.5, 457.5], [579.0, 447.0]]
+1280-2x offline 6 samples center [[532.0, 426.0], [532.0, 426.0], [532.0, 426.0]] MAE / >16% [0.82407, 1.03049]
+1366-1x panned centers 100/150/100 [[619.0, 435.0], [642.5, 445.5], [619.0, 435.0]]
+1366-1x offline 6 samples center [[572.0, 414.0], [572.0, 414.0], [572.0, 414.0]] MAE / >16% [0.9941, 1.50941]
+1366-2x panned centers 100/150/100 [[619.0, 435.0], [642.5, 445.5], [619.0, 435.0]]
+1366-2x offline 6 samples center [[572.0, 414.0], [572.0, 414.0], [572.0, 414.0]] MAE / >16% [0.90027, 1.0869]
+1440-1x panned centers 100/150/100 [[653.0, 487.0], [676.5, 497.5], [653.0, 487.0]]
+1440-1x offline 6 samples center [[606.0, 466.0], [606.0, 466.0], [606.0, 466.0]] MAE / >16% [0.75933, 1.24306]
+1440-2x panned centers 100/150/100 [[653.0, 487.0], [676.5, 497.5], [653.0, 487.0]]
+1440-2x offline 6 samples center [[606.0, 466.0], [606.0, 466.0], [606.0, 466.0]] MAE / >16% [0.67268, 0.8262]
+server exit 0
+python -B checks/judge.py evidence
+samples 36 anchors 72 max_axis_css_px 0 max_drift_css_px 0 failures 0
+judge exit 0
+python -B checks/judge.py evidence --wrong
+samples 36 anchors 72 max_axis_css_px 0 max_drift_css_px 0 failures 1
+FAIL ('1280-1x', 2, [390, 214], '#00FF00', '#FFC797')
+judge exit 1
+2026-12-29T17:34:55.750270+08:00 page/console errors 0 PASS
+exit=0
